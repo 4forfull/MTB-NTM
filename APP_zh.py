@@ -27,7 +27,7 @@ def load_model():
 
 @st.cache_data
 def load_image():
-    image_path = BASE_DIR / "img.jpg"
+    image_path = BASE_DIR / "img-zh.jpg"
 
     try:
         # 缓存前完整解码图片，避免重复使用延迟加载的PIL对象。
